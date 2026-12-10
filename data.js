@@ -11,9 +11,9 @@ window.__SERENITY_REPORT_DATA__ = {
       "compromised": 0,
       "error": 0
     },
-    "duration": 3381,
-    "startedAt": "2026-12-01T10:27:40.155Z",
-    "finishedAt": "2026-12-01T10:27:43.536Z",
+    "duration": 3482,
+    "startedAt": "2026-12-10T05:35:45.423Z",
+    "finishedAt": "2026-12-10T05:35:48.905Z",
     "testRunner": "Mocha"
   },
   "scenarios": [
@@ -21,15 +21,15 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "offers a web testing tutorial",
       "category": "serenity-js website",
       "outcome": "SUCCESS",
-      "duration": 1067,
-      "startedAt": "2026-12-01T10:27:40.155Z",
+      "duration": 1165,
+      "startedAt": "2026-12-10T05:35:45.423Z",
       "source": {
         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts"
       },
       "tags": [
         {
           "type": "browser",
-          "name": "chrome 158.0.8127.88"
+          "name": "chrome 160.0.8195.19"
         },
         {
           "type": "platform",
@@ -48,10 +48,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Alice navigates to \"https://serenity-js.org\"",
           "outcome": "SUCCESS",
-          "duration": 886,
+          "duration": 957,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-01T10:27:40.173Z",
+          "startedAt": "2026-12-10T05:35:45.445Z",
           "location": {
             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
             "line": 38,
@@ -59,7 +59,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-alice-navigates-to--https---serenity--3b7d2e5127.png",
+              "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-alice-navigates-to--https---serenity--3b7d2e5127.png",
               "type": "screenshot"
             }
           ]
@@ -67,10 +67,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Alice ensures that the text of page element located by id ('cta-start-automating') does equal \"Start automating 🚀\"",
           "outcome": "SUCCESS",
-          "duration": 24,
+          "duration": 27,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-01T10:27:41.111Z",
+          "startedAt": "2026-12-10T05:35:46.486Z",
           "location": {
             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
             "line": 39,
@@ -78,7 +78,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-alice-ensures-that-the-text-of-page-e-3b7d2e5127.png",
+              "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-alice-ensures-that-the-text-of-page-e-3b7d2e5127.png",
               "type": "screenshot"
             }
           ]
@@ -87,17 +87,17 @@ window.__SERENITY_REPORT_DATA__ = {
       "executionHistory": [
         {
           "outcome": "SUCCESS",
-          "run": "3030",
-          "timestamp": "2026-12-01T10:27:40.155Z",
-          "duration": 1067,
+          "run": "3038",
+          "timestamp": "2026-12-10T05:35:45.423Z",
+          "duration": 1165,
           "activities": [
             {
               "name": "Alice navigates to \"https://serenity-js.org\"",
               "outcome": "SUCCESS",
-              "duration": 886,
+              "duration": 957,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-01T10:27:40.173Z",
+              "startedAt": "2026-12-10T05:35:45.445Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                 "line": 38,
@@ -105,7 +105,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-alice-navigates-to--https---serenity--3b7d2e5127.png",
+                  "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-alice-navigates-to--https---serenity--3b7d2e5127.png",
                   "type": "screenshot"
                 }
               ]
@@ -113,10 +113,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Alice ensures that the text of page element located by id ('cta-start-automating') does equal \"Start automating 🚀\"",
               "outcome": "SUCCESS",
-              "duration": 24,
+              "duration": 27,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-01T10:27:41.111Z",
+              "startedAt": "2026-12-10T05:35:46.486Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                 "line": 39,
@@ -124,7 +124,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-alice-ensures-that-the-text-of-page-e-3b7d2e5127.png",
+                  "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-alice-ensures-that-the-text-of-page-e-3b7d2e5127.png",
                   "type": "screenshot"
                 }
               ]
@@ -163,21 +163,21 @@ window.__SERENITY_REPORT_DATA__ = {
           ]
         }
       ],
-      "id": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts:offers a web testing tutorial@serenity-js-mocha-webdriverio-template@chrome 158.0.8127.88@linux"
+      "id": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts:offers a web testing tutorial@serenity-js-mocha-webdriverio-template@chrome 160.0.8195.19@linux"
     },
     {
       "name": "offers examples to help you practice test automation",
       "category": "serenity-js website",
       "outcome": "SUCCESS",
-      "duration": 2312,
-      "startedAt": "2026-12-01T10:27:41.224Z",
+      "duration": 2315,
+      "startedAt": "2026-12-10T05:35:46.590Z",
       "source": {
         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts"
       },
       "tags": [
         {
           "type": "browser",
-          "name": "chrome 158.0.8127.88"
+          "name": "chrome 160.0.8195.19"
         },
         {
           "type": "platform",
@@ -196,15 +196,15 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Apisitt ensures all GitHub systems are operational",
           "outcome": "SUCCESS",
-          "duration": 256,
+          "duration": 285,
           "children": [
             {
               "name": "Apisitt sends a GET request to 'https://www.githubstatus.com/api/v2/status.json'",
               "outcome": "SUCCESS",
-              "duration": 119,
+              "duration": 146,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-01T10:27:41.229Z",
+              "startedAt": "2026-12-10T05:35:46.597Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                 "line": 68,
@@ -212,11 +212,11 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/artifact-get-https---www-githubstatus-com-api-v2-status-json-bedbc616d8.json",
+                  "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/artifact-get-https---www-githubstatus-com-api-v2-status-json-f7a77ae47c.json",
                   "type": "screenshot"
                 },
                 {
-                  "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-apisitt-sends-a-get-request-to--https-3b7d2e5127.png",
+                  "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-apisitt-sends-a-get-request-to--https-3b7d2e5127.png",
                   "type": "screenshot"
                 }
               ],
@@ -225,8 +225,8 @@ window.__SERENITY_REPORT_DATA__ = {
                 "url": "https://www.githubstatus.com/api/v2/status.json",
                 "requestHeaders": "Accept: application/json, text/plain, */*\nUser-Agent: axios/1.20.0\nAccept-Encoding: gzip, compress, deflate, br",
                 "statusCode": 200,
-                "responseHeaders": "content-type: application/json; charset=utf-8\ncontent-length: 215\nconnection: close\ndate: Tue, 01 Dec 2026 10:27:12 GMT\nx-download-options: noopen\nx-permitted-cross-domain-policies: none\nreferrer-policy: strict-origin-when-cross-origin\nx-statuspage-version: 3ecb3d245ac717afdc72b5722ea86391af6f239a\nstrict-transport-security: max-age=259200\nx-statuspage-skip-logging: true\naccess-control-allow-origin: *\ncache-control: max-age=10, public, s-maxage=10, stale-while-revalidate=20, stale-if-error=3600\nx-pollinator-metadata-service: status-page-web-pages\nx-runtime: 0.060579\nserver: AtlassianEdge\naccept-ranges: bytes\nx-content-type-options: nosniff\nx-xss-protection: 1; mode=block\natl-traceid: d2664a82746445ad906f03db18031be3\natl-request-id: d2664a82-7464-45ad-906f-03db18031be3\nreport-to: {\"endpoints\": [{\"url\": \"https://dz8aopenkvv6s.cloudfront.net\"}], \"group\": \"endpoint-1\", \"include_subdomains\": true, \"max_age\": 600}\nnel: {\"failure_fraction\": 0.01, \"include_subdomains\": true, \"max_age\": 600, \"report_to\": \"endpoint-1\"}\netag: W/\"36f5874c886f3e608c8e70f2fc341880\"\nvary: Accept,Accept-Encoding\nx-cache: Hit from cloudfront\nvia: 1.1 44560179599d3ceafce5daacf7e6a68a.cloudfront.net (CloudFront)\nx-amz-cf-pop: ORD56-P12\nalt-svc: h3=\":443\"; ma=86400\nx-amz-cf-id: piSfXYQjveuaECsxPH0JoFH4jrAKs7ohnjj3QCl1pFBt6D7BJnHC2w==\nage: 29",
-                "responseBody": "{\n    \"page\": {\n        \"id\": \"kctbh9vrtdwd\",\n        \"name\": \"GitHub\",\n        \"url\": \"https://www.githubstatus.com\",\n        \"time_zone\": \"Etc/UTC\",\n        \"updated_at\": \"2026-12-01T09:24:23.418Z\"\n    },\n    \"status\": {\n        \"indicator\": \"none\",\n        \"description\": \"All Systems Operational\"\n    }\n}"
+                "responseHeaders": "content-type: application/json; charset=utf-8\ncontent-length: 215\nconnection: close\ndate: Thu, 10 Dec 2026 05:35:38 GMT\nx-download-options: noopen\nx-permitted-cross-domain-policies: none\nreferrer-policy: strict-origin-when-cross-origin\nx-statuspage-version: b87c89d2520da718664330b6e5e9fd5442da5266\nstrict-transport-security: max-age=259200\nx-statuspage-skip-logging: true\naccess-control-allow-origin: *\ncache-control: max-age=10, public, s-maxage=10, stale-while-revalidate=20, stale-if-error=3600\nx-pollinator-metadata-service: status-page-web-pages\nx-runtime: 0.053115\nserver: AtlassianEdge\naccept-ranges: bytes\nx-content-type-options: nosniff\nx-xss-protection: 1; mode=block\natl-traceid: 9f0671b2a54846f9bba3d5748f714a70\natl-request-id: 9f0671b2-a548-46f9-bba3-d5748f714a70\nreport-to: {\"endpoints\": [{\"url\": \"https://dz8aopenkvv6s.cloudfront.net\"}], \"group\": \"endpoint-1\", \"include_subdomains\": true, \"max_age\": 600}\nnel: {\"failure_fraction\": 0.01, \"include_subdomains\": true, \"max_age\": 600, \"report_to\": \"endpoint-1\"}\netag: W/\"81252666e3ade0ce86a53ff387396fcf\"\nvary: Accept,Accept-Encoding\nx-cache: Hit from cloudfront\nvia: 1.1 e0634f0f53d0a85cd36335242b7da5dc.cloudfront.net (CloudFront)\nx-amz-cf-pop: ATL59-P4\nalt-svc: h3=\":443\"; ma=86400\nx-amz-cf-id: zn4fB53mhN1lsRHJ3_BgA_3L4Mox269tANYjFq3OQIy_2g711QgH5Q==\nage: 8",
+                "responseBody": "{\n    \"page\": {\n        \"id\": \"kctbh9vrtdwd\",\n        \"name\": \"GitHub\",\n        \"url\": \"https://www.githubstatus.com\",\n        \"time_zone\": \"Etc/UTC\",\n        \"updated_at\": \"2026-12-10T04:07:54.292Z\"\n    },\n    \"status\": {\n        \"indicator\": \"none\",\n        \"description\": \"All Systems Operational\"\n    }\n}"
               }
             },
             {
@@ -235,7 +235,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "duration": 1,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-01T10:27:41.391Z",
+              "startedAt": "2026-12-10T05:35:46.785Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                 "line": 68,
@@ -243,7 +243,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-apisitt-ensures-that-the-status-of-th-3b7d2e5127.png",
+                  "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-apisitt-ensures-that-the-status-of-th-3b7d2e5127.png",
                   "type": "screenshot"
                 }
               ]
@@ -254,7 +254,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "duration": 1,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-01T10:27:41.443Z",
+              "startedAt": "2026-12-10T05:35:46.830Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                 "line": 68,
@@ -262,14 +262,14 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-apisitt-ensures-that-github-status-do-3b7d2e5127.png",
+                  "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-apisitt-ensures-that-github-status-do-3b7d2e5127.png",
                   "type": "screenshot"
                 }
               ]
             }
           ],
           "type": "Task",
-          "startedAt": "2026-12-01T10:27:41.229Z",
+          "startedAt": "2026-12-10T05:35:46.597Z",
           "location": {
             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
             "line": 68,
@@ -279,20 +279,20 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Wendy starts with a list containing 3 items",
           "outcome": "SUCCESS",
-          "duration": 1532,
+          "duration": 1390,
           "children": [
             {
               "name": "Wendy creates an empty todo list",
               "outcome": "SUCCESS",
-              "duration": 801,
+              "duration": 587,
               "children": [
                 {
                   "name": "Wendy navigates to \"https://todo-app.serenity-js.org/\"",
                   "outcome": "SUCCESS",
-                  "duration": 568,
+                  "duration": 296,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:41.506Z",
+                  "startedAt": "2026-12-10T05:35:46.912Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 34,
@@ -300,7 +300,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-navigates-to--https---todo-app--7b0b3e7c34.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-navigates-to--https---todo-app--7b0b3e7c34.png",
                       "type": "screenshot"
                     }
                   ]
@@ -308,10 +308,10 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy ensures that website title does equal \"Serenity/JS TodoApp\"",
                   "outcome": "SUCCESS",
-                  "duration": 13,
+                  "duration": 15,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:42.125Z",
+                  "startedAt": "2026-12-10T05:35:47.280Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                     "line": 73,
@@ -319,7 +319,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-ensures-that-website-title-does-7b0b3e7c34.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-ensures-that-website-title-does-7b0b3e7c34.png",
                       "type": "screenshot"
                     }
                   ]
@@ -327,10 +327,10 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy waits until \"What needs to be done?\" input box does become visible",
                   "outcome": "SUCCESS",
-                  "duration": 48,
+                  "duration": 53,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:42.190Z",
+                  "startedAt": "2026-12-10T05:35:47.367Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 34,
@@ -338,7 +338,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-waits-until--what-needs-to-be-d-7b0b3e7c34.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-waits-until--what-needs-to-be-d-7b0b3e7c34.png",
                       "type": "screenshot"
                     }
                   ]
@@ -346,15 +346,15 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy empties local storage if needed",
                   "outcome": "SUCCESS",
-                  "duration": 15,
+                  "duration": 16,
                   "children": [
                     {
                       "name": "Wendy checks whether <<persisted items>>.length does have value greater than 0",
                       "outcome": "SUCCESS",
-                      "duration": 15,
+                      "duration": 16,
                       "children": [],
                       "type": "Task",
-                      "startedAt": "2026-12-01T10:27:42.291Z",
+                      "startedAt": "2026-12-10T05:35:47.482Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 20,
@@ -363,7 +363,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-01T10:27:42.291Z",
+                  "startedAt": "2026-12-10T05:35:47.482Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 20,
@@ -372,7 +372,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-01T10:27:41.505Z",
+              "startedAt": "2026-12-10T05:35:46.911Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                 "line": 34,
@@ -382,15 +382,15 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Wendy records an item called 'Buy dog food'",
               "outcome": "SUCCESS",
-              "duration": 252,
+              "duration": 267,
               "children": [
                 {
                   "name": "Wendy enters \"Buy dog food\" into \"What needs to be done?\" input box",
                   "outcome": "SUCCESS",
-                  "duration": 32,
+                  "duration": 36,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:42.306Z",
+                  "startedAt": "2026-12-10T05:35:47.498Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 40,
@@ -398,7 +398,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-enters--buy-dog-food--into--wha-f81528b487.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-enters--buy-dog-food--into--wha-f81528b487.png",
                       "type": "screenshot"
                     }
                   ]
@@ -406,10 +406,10 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy presses key Enter in \"What needs to be done?\" input box",
                   "outcome": "SUCCESS",
-                  "duration": 60,
+                  "duration": 61,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:42.389Z",
+                  "startedAt": "2026-12-10T05:35:47.596Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 41,
@@ -417,7 +417,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-presses-key-enter-in--what-need-352c3cf374.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-presses-key-enter-in--what-need-352c3cf374.png",
                       "type": "screenshot"
                     }
                   ]
@@ -425,10 +425,10 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy waits until the text of displayed items does contain \"Buy dog food\"",
                   "outcome": "SUCCESS",
-                  "duration": 26,
+                  "duration": 27,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:42.491Z",
+                  "startedAt": "2026-12-10T05:35:47.698Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 35,
@@ -436,14 +436,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-waits-until-the-text-of-display-352c3cf374.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-waits-until-the-text-of-display-352c3cf374.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-01T10:27:42.306Z",
+              "startedAt": "2026-12-10T05:35:47.498Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                 "line": 35,
@@ -453,15 +453,15 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Wendy records an item called 'Feed the dog'",
               "outcome": "SUCCESS",
-              "duration": 216,
+              "duration": 244,
               "children": [
                 {
                   "name": "Wendy enters \"Feed the dog\" into \"What needs to be done?\" input box",
                   "outcome": "SUCCESS",
-                  "duration": 24,
+                  "duration": 32,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:42.559Z",
+                  "startedAt": "2026-12-10T05:35:47.766Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 40,
@@ -469,7 +469,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-enters--feed-the-dog--into--wha-1e634d11d8.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-enters--feed-the-dog--into--wha-1e634d11d8.png",
                       "type": "screenshot"
                     }
                   ]
@@ -477,10 +477,10 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy presses key Enter in \"What needs to be done?\" input box",
                   "outcome": "SUCCESS",
-                  "duration": 45,
+                  "duration": 46,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:42.624Z",
+                  "startedAt": "2026-12-10T05:35:47.849Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 41,
@@ -488,7 +488,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-presses-key-enter-in--what-need-5bcda1ff33.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-presses-key-enter-in--what-need-5bcda1ff33.png",
                       "type": "screenshot"
                     }
                   ]
@@ -496,10 +496,10 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy waits until the text of displayed items does contain \"Feed the dog\"",
                   "outcome": "SUCCESS",
-                  "duration": 32,
+                  "duration": 34,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:42.700Z",
+                  "startedAt": "2026-12-10T05:35:47.946Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 35,
@@ -507,14 +507,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-waits-until-the-text-of-display-5bcda1ff33.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-waits-until-the-text-of-display-5bcda1ff33.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-01T10:27:42.559Z",
+              "startedAt": "2026-12-10T05:35:47.766Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                 "line": 35,
@@ -524,15 +524,15 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Wendy records an item called \"Book a vet's appointment\"",
               "outcome": "SUCCESS",
-              "duration": 261,
+              "duration": 291,
               "children": [
                 {
                   "name": "Wendy enters \"Book a vet's appointment\" into \"What needs to be done?\" input box",
                   "outcome": "SUCCESS",
-                  "duration": 30,
+                  "duration": 39,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:42.776Z",
+                  "startedAt": "2026-12-10T05:35:48.010Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 40,
@@ -540,7 +540,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-enters--book-a-vet-s-appointmen-03f7e70cee.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-enters--book-a-vet-s-appointmen-03f7e70cee.png",
                       "type": "screenshot"
                     }
                   ]
@@ -548,10 +548,10 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy presses key Enter in \"What needs to be done?\" input box",
                   "outcome": "SUCCESS",
-                  "duration": 48,
+                  "duration": 47,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:42.858Z",
+                  "startedAt": "2026-12-10T05:35:48.100Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 41,
@@ -559,7 +559,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-presses-key-enter-in--what-need-0a88cf2627.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-presses-key-enter-in--what-need-0a88cf2627.png",
                       "type": "screenshot"
                     }
                   ]
@@ -567,10 +567,10 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy waits until the text of displayed items does contain \"Book a vet's appointment\"",
                   "outcome": "SUCCESS",
-                  "duration": 38,
+                  "duration": 40,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:42.959Z",
+                  "startedAt": "2026-12-10T05:35:48.200Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 35,
@@ -578,14 +578,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-waits-until-the-text-of-display-0a88cf2627.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-waits-until-the-text-of-display-0a88cf2627.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-01T10:27:42.776Z",
+              "startedAt": "2026-12-10T05:35:48.010Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                 "line": 35,
@@ -594,7 +594,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Task",
-          "startedAt": "2026-12-01T10:27:41.505Z",
+          "startedAt": "2026-12-10T05:35:46.911Z",
           "location": {
             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
             "line": 73,
@@ -604,30 +604,30 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Wendy marks the following items as completed: [ 'Buy dog food', 'Feed the dog' ]",
           "outcome": "SUCCESS",
-          "duration": 405,
+          "duration": 484,
           "children": [
             {
               "name": "Wendy marks an item called 'Buy dog food' as completed",
               "outcome": "SUCCESS",
-              "duration": 214,
+              "duration": 251,
               "children": [
                 {
                   "name": "Wendy checks whether CSS classes of an item called 'Buy dog food' does not contain \"completed\"",
                   "outcome": "SUCCESS",
-                  "duration": 214,
+                  "duration": 250,
                   "children": [
                     {
                       "name": "Wendy toggles the completion status of an item called 'Buy dog food'",
                       "outcome": "SUCCESS",
-                      "duration": 180,
+                      "duration": 212,
                       "children": [
                         {
                           "name": "Wendy clicks on toggle button of an item called 'Buy dog food'",
                           "outcome": "SUCCESS",
-                          "duration": 128,
+                          "duration": 160,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-01T10:27:43.071Z",
+                          "startedAt": "2026-12-10T05:35:48.340Z",
                           "location": {
                             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
                             "line": 24,
@@ -635,14 +635,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-clicks-on-toggle-button-of-an-i-9aecc71117.png",
+                              "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-clicks-on-toggle-button-of-an-i-9aecc71117.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-01T10:27:43.071Z",
+                      "startedAt": "2026-12-10T05:35:48.340Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
                         "line": 13,
@@ -651,7 +651,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-01T10:27:43.037Z",
+                  "startedAt": "2026-12-10T05:35:48.302Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 47,
@@ -660,7 +660,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-01T10:27:43.037Z",
+              "startedAt": "2026-12-10T05:35:48.301Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                 "line": 47,
@@ -670,25 +670,25 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Wendy marks an item called 'Feed the dog' as completed",
               "outcome": "SUCCESS",
-              "duration": 191,
+              "duration": 232,
               "children": [
                 {
                   "name": "Wendy checks whether CSS classes of an item called 'Feed the dog' does not contain \"completed\"",
                   "outcome": "SUCCESS",
-                  "duration": 191,
+                  "duration": 232,
                   "children": [
                     {
                       "name": "Wendy toggles the completion status of an item called 'Feed the dog'",
                       "outcome": "SUCCESS",
-                      "duration": 154,
+                      "duration": 193,
                       "children": [
                         {
                           "name": "Wendy clicks on toggle button of an item called 'Feed the dog'",
                           "outcome": "SUCCESS",
-                          "duration": 101,
+                          "duration": 130,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-01T10:27:43.289Z",
+                          "startedAt": "2026-12-10T05:35:48.591Z",
                           "location": {
                             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
                             "line": 24,
@@ -696,14 +696,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-clicks-on-toggle-button-of-an-i-5f4b0ac12f.png",
+                              "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-clicks-on-toggle-button-of-an-i-5f4b0ac12f.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-01T10:27:43.288Z",
+                      "startedAt": "2026-12-10T05:35:48.591Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
                         "line": 13,
@@ -712,7 +712,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-01T10:27:43.251Z",
+                  "startedAt": "2026-12-10T05:35:48.552Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 47,
@@ -721,7 +721,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-01T10:27:43.251Z",
+              "startedAt": "2026-12-10T05:35:48.552Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                 "line": 47,
@@ -730,7 +730,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Task",
-          "startedAt": "2026-12-01T10:27:43.037Z",
+          "startedAt": "2026-12-10T05:35:48.301Z",
           "location": {
             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
             "line": 78,
@@ -740,10 +740,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Wendy ensures that number of items left does equal 1",
           "outcome": "SUCCESS",
-          "duration": 19,
+          "duration": 58,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-01T10:27:43.443Z",
+          "startedAt": "2026-12-10T05:35:48.785Z",
           "location": {
             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
             "line": 82,
@@ -751,7 +751,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-ensures-that-number-of-items-le-5f4b0ac12f.png",
+              "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-ensures-that-number-of-items-le-5f4b0ac12f.png",
               "type": "screenshot"
             }
           ]
@@ -760,22 +760,22 @@ window.__SERENITY_REPORT_DATA__ = {
       "executionHistory": [
         {
           "outcome": "SUCCESS",
-          "run": "3030",
-          "timestamp": "2026-12-01T10:27:40.155Z",
-          "duration": 2312,
+          "run": "3038",
+          "timestamp": "2026-12-10T05:35:45.423Z",
+          "duration": 2315,
           "activities": [
             {
               "name": "Apisitt ensures all GitHub systems are operational",
               "outcome": "SUCCESS",
-              "duration": 256,
+              "duration": 285,
               "children": [
                 {
                   "name": "Apisitt sends a GET request to 'https://www.githubstatus.com/api/v2/status.json'",
                   "outcome": "SUCCESS",
-                  "duration": 119,
+                  "duration": 146,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:41.229Z",
+                  "startedAt": "2026-12-10T05:35:46.597Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                     "line": 68,
@@ -783,11 +783,11 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/artifact-get-https---www-githubstatus-com-api-v2-status-json-bedbc616d8.json",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/artifact-get-https---www-githubstatus-com-api-v2-status-json-f7a77ae47c.json",
                       "type": "screenshot"
                     },
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-apisitt-sends-a-get-request-to--https-3b7d2e5127.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-apisitt-sends-a-get-request-to--https-3b7d2e5127.png",
                       "type": "screenshot"
                     }
                   ],
@@ -796,8 +796,8 @@ window.__SERENITY_REPORT_DATA__ = {
                     "url": "https://www.githubstatus.com/api/v2/status.json",
                     "requestHeaders": "Accept: application/json, text/plain, */*\nUser-Agent: axios/1.20.0\nAccept-Encoding: gzip, compress, deflate, br",
                     "statusCode": 200,
-                    "responseHeaders": "content-type: application/json; charset=utf-8\ncontent-length: 215\nconnection: close\ndate: Tue, 01 Dec 2026 10:27:12 GMT\nx-download-options: noopen\nx-permitted-cross-domain-policies: none\nreferrer-policy: strict-origin-when-cross-origin\nx-statuspage-version: 3ecb3d245ac717afdc72b5722ea86391af6f239a\nstrict-transport-security: max-age=259200\nx-statuspage-skip-logging: true\naccess-control-allow-origin: *\ncache-control: max-age=10, public, s-maxage=10, stale-while-revalidate=20, stale-if-error=3600\nx-pollinator-metadata-service: status-page-web-pages\nx-runtime: 0.060579\nserver: AtlassianEdge\naccept-ranges: bytes\nx-content-type-options: nosniff\nx-xss-protection: 1; mode=block\natl-traceid: d2664a82746445ad906f03db18031be3\natl-request-id: d2664a82-7464-45ad-906f-03db18031be3\nreport-to: {\"endpoints\": [{\"url\": \"https://dz8aopenkvv6s.cloudfront.net\"}], \"group\": \"endpoint-1\", \"include_subdomains\": true, \"max_age\": 600}\nnel: {\"failure_fraction\": 0.01, \"include_subdomains\": true, \"max_age\": 600, \"report_to\": \"endpoint-1\"}\netag: W/\"36f5874c886f3e608c8e70f2fc341880\"\nvary: Accept,Accept-Encoding\nx-cache: Hit from cloudfront\nvia: 1.1 44560179599d3ceafce5daacf7e6a68a.cloudfront.net (CloudFront)\nx-amz-cf-pop: ORD56-P12\nalt-svc: h3=\":443\"; ma=86400\nx-amz-cf-id: piSfXYQjveuaECsxPH0JoFH4jrAKs7ohnjj3QCl1pFBt6D7BJnHC2w==\nage: 29",
-                    "responseBody": "{\n    \"page\": {\n        \"id\": \"kctbh9vrtdwd\",\n        \"name\": \"GitHub\",\n        \"url\": \"https://www.githubstatus.com\",\n        \"time_zone\": \"Etc/UTC\",\n        \"updated_at\": \"2026-12-01T09:24:23.418Z\"\n    },\n    \"status\": {\n        \"indicator\": \"none\",\n        \"description\": \"All Systems Operational\"\n    }\n}"
+                    "responseHeaders": "content-type: application/json; charset=utf-8\ncontent-length: 215\nconnection: close\ndate: Thu, 10 Dec 2026 05:35:38 GMT\nx-download-options: noopen\nx-permitted-cross-domain-policies: none\nreferrer-policy: strict-origin-when-cross-origin\nx-statuspage-version: b87c89d2520da718664330b6e5e9fd5442da5266\nstrict-transport-security: max-age=259200\nx-statuspage-skip-logging: true\naccess-control-allow-origin: *\ncache-control: max-age=10, public, s-maxage=10, stale-while-revalidate=20, stale-if-error=3600\nx-pollinator-metadata-service: status-page-web-pages\nx-runtime: 0.053115\nserver: AtlassianEdge\naccept-ranges: bytes\nx-content-type-options: nosniff\nx-xss-protection: 1; mode=block\natl-traceid: 9f0671b2a54846f9bba3d5748f714a70\natl-request-id: 9f0671b2-a548-46f9-bba3-d5748f714a70\nreport-to: {\"endpoints\": [{\"url\": \"https://dz8aopenkvv6s.cloudfront.net\"}], \"group\": \"endpoint-1\", \"include_subdomains\": true, \"max_age\": 600}\nnel: {\"failure_fraction\": 0.01, \"include_subdomains\": true, \"max_age\": 600, \"report_to\": \"endpoint-1\"}\netag: W/\"81252666e3ade0ce86a53ff387396fcf\"\nvary: Accept,Accept-Encoding\nx-cache: Hit from cloudfront\nvia: 1.1 e0634f0f53d0a85cd36335242b7da5dc.cloudfront.net (CloudFront)\nx-amz-cf-pop: ATL59-P4\nalt-svc: h3=\":443\"; ma=86400\nx-amz-cf-id: zn4fB53mhN1lsRHJ3_BgA_3L4Mox269tANYjFq3OQIy_2g711QgH5Q==\nage: 8",
+                    "responseBody": "{\n    \"page\": {\n        \"id\": \"kctbh9vrtdwd\",\n        \"name\": \"GitHub\",\n        \"url\": \"https://www.githubstatus.com\",\n        \"time_zone\": \"Etc/UTC\",\n        \"updated_at\": \"2026-12-10T04:07:54.292Z\"\n    },\n    \"status\": {\n        \"indicator\": \"none\",\n        \"description\": \"All Systems Operational\"\n    }\n}"
                   }
                 },
                 {
@@ -806,7 +806,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   "duration": 1,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:41.391Z",
+                  "startedAt": "2026-12-10T05:35:46.785Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                     "line": 68,
@@ -814,7 +814,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-apisitt-ensures-that-the-status-of-th-3b7d2e5127.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-apisitt-ensures-that-the-status-of-th-3b7d2e5127.png",
                       "type": "screenshot"
                     }
                   ]
@@ -825,7 +825,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   "duration": 1,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-01T10:27:41.443Z",
+                  "startedAt": "2026-12-10T05:35:46.830Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                     "line": 68,
@@ -833,14 +833,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-apisitt-ensures-that-github-status-do-3b7d2e5127.png",
+                      "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-apisitt-ensures-that-github-status-do-3b7d2e5127.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-01T10:27:41.229Z",
+              "startedAt": "2026-12-10T05:35:46.597Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                 "line": 68,
@@ -850,20 +850,20 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Wendy starts with a list containing 3 items",
               "outcome": "SUCCESS",
-              "duration": 1532,
+              "duration": 1390,
               "children": [
                 {
                   "name": "Wendy creates an empty todo list",
                   "outcome": "SUCCESS",
-                  "duration": 801,
+                  "duration": 587,
                   "children": [
                     {
                       "name": "Wendy navigates to \"https://todo-app.serenity-js.org/\"",
                       "outcome": "SUCCESS",
-                      "duration": 568,
+                      "duration": 296,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:41.506Z",
+                      "startedAt": "2026-12-10T05:35:46.912Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 34,
@@ -871,7 +871,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-navigates-to--https---todo-app--7b0b3e7c34.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-navigates-to--https---todo-app--7b0b3e7c34.png",
                           "type": "screenshot"
                         }
                       ]
@@ -879,10 +879,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Wendy ensures that website title does equal \"Serenity/JS TodoApp\"",
                       "outcome": "SUCCESS",
-                      "duration": 13,
+                      "duration": 15,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:42.125Z",
+                      "startedAt": "2026-12-10T05:35:47.280Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                         "line": 73,
@@ -890,7 +890,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-ensures-that-website-title-does-7b0b3e7c34.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-ensures-that-website-title-does-7b0b3e7c34.png",
                           "type": "screenshot"
                         }
                       ]
@@ -898,10 +898,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Wendy waits until \"What needs to be done?\" input box does become visible",
                       "outcome": "SUCCESS",
-                      "duration": 48,
+                      "duration": 53,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:42.190Z",
+                      "startedAt": "2026-12-10T05:35:47.367Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 34,
@@ -909,7 +909,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-waits-until--what-needs-to-be-d-7b0b3e7c34.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-waits-until--what-needs-to-be-d-7b0b3e7c34.png",
                           "type": "screenshot"
                         }
                       ]
@@ -917,15 +917,15 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Wendy empties local storage if needed",
                       "outcome": "SUCCESS",
-                      "duration": 15,
+                      "duration": 16,
                       "children": [
                         {
                           "name": "Wendy checks whether <<persisted items>>.length does have value greater than 0",
                           "outcome": "SUCCESS",
-                          "duration": 15,
+                          "duration": 16,
                           "children": [],
                           "type": "Task",
-                          "startedAt": "2026-12-01T10:27:42.291Z",
+                          "startedAt": "2026-12-10T05:35:47.482Z",
                           "location": {
                             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                             "line": 20,
@@ -934,7 +934,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-01T10:27:42.291Z",
+                      "startedAt": "2026-12-10T05:35:47.482Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 20,
@@ -943,7 +943,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-01T10:27:41.505Z",
+                  "startedAt": "2026-12-10T05:35:46.911Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 34,
@@ -953,15 +953,15 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy records an item called 'Buy dog food'",
                   "outcome": "SUCCESS",
-                  "duration": 252,
+                  "duration": 267,
                   "children": [
                     {
                       "name": "Wendy enters \"Buy dog food\" into \"What needs to be done?\" input box",
                       "outcome": "SUCCESS",
-                      "duration": 32,
+                      "duration": 36,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:42.306Z",
+                      "startedAt": "2026-12-10T05:35:47.498Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 40,
@@ -969,7 +969,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-enters--buy-dog-food--into--wha-f81528b487.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-enters--buy-dog-food--into--wha-f81528b487.png",
                           "type": "screenshot"
                         }
                       ]
@@ -977,10 +977,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Wendy presses key Enter in \"What needs to be done?\" input box",
                       "outcome": "SUCCESS",
-                      "duration": 60,
+                      "duration": 61,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:42.389Z",
+                      "startedAt": "2026-12-10T05:35:47.596Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 41,
@@ -988,7 +988,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-presses-key-enter-in--what-need-352c3cf374.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-presses-key-enter-in--what-need-352c3cf374.png",
                           "type": "screenshot"
                         }
                       ]
@@ -996,10 +996,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Wendy waits until the text of displayed items does contain \"Buy dog food\"",
                       "outcome": "SUCCESS",
-                      "duration": 26,
+                      "duration": 27,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:42.491Z",
+                      "startedAt": "2026-12-10T05:35:47.698Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 35,
@@ -1007,14 +1007,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-waits-until-the-text-of-display-352c3cf374.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-waits-until-the-text-of-display-352c3cf374.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-01T10:27:42.306Z",
+                  "startedAt": "2026-12-10T05:35:47.498Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 35,
@@ -1024,15 +1024,15 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy records an item called 'Feed the dog'",
                   "outcome": "SUCCESS",
-                  "duration": 216,
+                  "duration": 244,
                   "children": [
                     {
                       "name": "Wendy enters \"Feed the dog\" into \"What needs to be done?\" input box",
                       "outcome": "SUCCESS",
-                      "duration": 24,
+                      "duration": 32,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:42.559Z",
+                      "startedAt": "2026-12-10T05:35:47.766Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 40,
@@ -1040,7 +1040,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-enters--feed-the-dog--into--wha-1e634d11d8.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-enters--feed-the-dog--into--wha-1e634d11d8.png",
                           "type": "screenshot"
                         }
                       ]
@@ -1048,10 +1048,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Wendy presses key Enter in \"What needs to be done?\" input box",
                       "outcome": "SUCCESS",
-                      "duration": 45,
+                      "duration": 46,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:42.624Z",
+                      "startedAt": "2026-12-10T05:35:47.849Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 41,
@@ -1059,7 +1059,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-presses-key-enter-in--what-need-5bcda1ff33.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-presses-key-enter-in--what-need-5bcda1ff33.png",
                           "type": "screenshot"
                         }
                       ]
@@ -1067,10 +1067,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Wendy waits until the text of displayed items does contain \"Feed the dog\"",
                       "outcome": "SUCCESS",
-                      "duration": 32,
+                      "duration": 34,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:42.700Z",
+                      "startedAt": "2026-12-10T05:35:47.946Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 35,
@@ -1078,14 +1078,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-waits-until-the-text-of-display-5bcda1ff33.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-waits-until-the-text-of-display-5bcda1ff33.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-01T10:27:42.559Z",
+                  "startedAt": "2026-12-10T05:35:47.766Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 35,
@@ -1095,15 +1095,15 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy records an item called \"Book a vet's appointment\"",
                   "outcome": "SUCCESS",
-                  "duration": 261,
+                  "duration": 291,
                   "children": [
                     {
                       "name": "Wendy enters \"Book a vet's appointment\" into \"What needs to be done?\" input box",
                       "outcome": "SUCCESS",
-                      "duration": 30,
+                      "duration": 39,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:42.776Z",
+                      "startedAt": "2026-12-10T05:35:48.010Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 40,
@@ -1111,7 +1111,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-enters--book-a-vet-s-appointmen-03f7e70cee.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-enters--book-a-vet-s-appointmen-03f7e70cee.png",
                           "type": "screenshot"
                         }
                       ]
@@ -1119,10 +1119,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Wendy presses key Enter in \"What needs to be done?\" input box",
                       "outcome": "SUCCESS",
-                      "duration": 48,
+                      "duration": 47,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:42.858Z",
+                      "startedAt": "2026-12-10T05:35:48.100Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 41,
@@ -1130,7 +1130,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-presses-key-enter-in--what-need-0a88cf2627.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-presses-key-enter-in--what-need-0a88cf2627.png",
                           "type": "screenshot"
                         }
                       ]
@@ -1138,10 +1138,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Wendy waits until the text of displayed items does contain \"Book a vet's appointment\"",
                       "outcome": "SUCCESS",
-                      "duration": 38,
+                      "duration": 40,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-01T10:27:42.959Z",
+                      "startedAt": "2026-12-10T05:35:48.200Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 35,
@@ -1149,14 +1149,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-waits-until-the-text-of-display-0a88cf2627.png",
+                          "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-waits-until-the-text-of-display-0a88cf2627.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-01T10:27:42.776Z",
+                  "startedAt": "2026-12-10T05:35:48.010Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 35,
@@ -1165,7 +1165,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-01T10:27:41.505Z",
+              "startedAt": "2026-12-10T05:35:46.911Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                 "line": 73,
@@ -1175,30 +1175,30 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Wendy marks the following items as completed: [ 'Buy dog food', 'Feed the dog' ]",
               "outcome": "SUCCESS",
-              "duration": 405,
+              "duration": 484,
               "children": [
                 {
                   "name": "Wendy marks an item called 'Buy dog food' as completed",
                   "outcome": "SUCCESS",
-                  "duration": 214,
+                  "duration": 251,
                   "children": [
                     {
                       "name": "Wendy checks whether CSS classes of an item called 'Buy dog food' does not contain \"completed\"",
                       "outcome": "SUCCESS",
-                      "duration": 214,
+                      "duration": 250,
                       "children": [
                         {
                           "name": "Wendy toggles the completion status of an item called 'Buy dog food'",
                           "outcome": "SUCCESS",
-                          "duration": 180,
+                          "duration": 212,
                           "children": [
                             {
                               "name": "Wendy clicks on toggle button of an item called 'Buy dog food'",
                               "outcome": "SUCCESS",
-                              "duration": 128,
+                              "duration": 160,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-01T10:27:43.071Z",
+                              "startedAt": "2026-12-10T05:35:48.340Z",
                               "location": {
                                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
                                 "line": 24,
@@ -1206,14 +1206,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-clicks-on-toggle-button-of-an-i-9aecc71117.png",
+                                  "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-clicks-on-toggle-button-of-an-i-9aecc71117.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-01T10:27:43.071Z",
+                          "startedAt": "2026-12-10T05:35:48.340Z",
                           "location": {
                             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
                             "line": 13,
@@ -1222,7 +1222,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-01T10:27:43.037Z",
+                      "startedAt": "2026-12-10T05:35:48.302Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 47,
@@ -1231,7 +1231,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-01T10:27:43.037Z",
+                  "startedAt": "2026-12-10T05:35:48.301Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 47,
@@ -1241,25 +1241,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Wendy marks an item called 'Feed the dog' as completed",
                   "outcome": "SUCCESS",
-                  "duration": 191,
+                  "duration": 232,
                   "children": [
                     {
                       "name": "Wendy checks whether CSS classes of an item called 'Feed the dog' does not contain \"completed\"",
                       "outcome": "SUCCESS",
-                      "duration": 191,
+                      "duration": 232,
                       "children": [
                         {
                           "name": "Wendy toggles the completion status of an item called 'Feed the dog'",
                           "outcome": "SUCCESS",
-                          "duration": 154,
+                          "duration": 193,
                           "children": [
                             {
                               "name": "Wendy clicks on toggle button of an item called 'Feed the dog'",
                               "outcome": "SUCCESS",
-                              "duration": 101,
+                              "duration": 130,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-01T10:27:43.289Z",
+                              "startedAt": "2026-12-10T05:35:48.591Z",
                               "location": {
                                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
                                 "line": 24,
@@ -1267,14 +1267,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-clicks-on-toggle-button-of-an-i-5f4b0ac12f.png",
+                                  "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-clicks-on-toggle-button-of-an-i-5f4b0ac12f.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-01T10:27:43.288Z",
+                          "startedAt": "2026-12-10T05:35:48.591Z",
                           "location": {
                             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
                             "line": 13,
@@ -1283,7 +1283,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-01T10:27:43.251Z",
+                      "startedAt": "2026-12-10T05:35:48.552Z",
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                         "line": 47,
@@ -1292,7 +1292,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-01T10:27:43.251Z",
+                  "startedAt": "2026-12-10T05:35:48.552Z",
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
                     "line": 47,
@@ -1301,7 +1301,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-01T10:27:43.037Z",
+              "startedAt": "2026-12-10T05:35:48.301Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                 "line": 78,
@@ -1311,10 +1311,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Wendy ensures that number of items left does equal 1",
               "outcome": "SUCCESS",
-              "duration": 19,
+              "duration": 58,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-01T10:27:43.443Z",
+              "startedAt": "2026-12-10T05:35:48.785Z",
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
                 "line": 82,
@@ -1322,7 +1322,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3030/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-158-0-8127-88-wendy-ensures-that-number-of-items-le-5f4b0ac12f.png",
+                  "path": "test-runs/3038/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-160-0-8195-19-wendy-ensures-that-number-of-items-le-5f4b0ac12f.png",
                   "type": "screenshot"
                 }
               ]
@@ -1390,13 +1390,13 @@ window.__SERENITY_REPORT_DATA__ = {
           ]
         }
       ],
-      "id": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts:offers examples to help you practice test automation@serenity-js-mocha-webdriverio-template@chrome 158.0.8127.88@linux"
+      "id": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts:offers examples to help you practice test automation@serenity-js-mocha-webdriverio-template@chrome 160.0.8195.19@linux"
     }
   ],
   "history": [
     {
-      "timestamp": "2026-12-01T10:27:40.155Z",
-      "duration": 3381,
+      "timestamp": "2026-12-10T05:35:45.423Z",
+      "duration": 3482,
       "outcomes": {
         "passed": 2,
         "failed": 0,
@@ -1405,13 +1405,13 @@ window.__SERENITY_REPORT_DATA__ = {
         "compromised": 0,
         "error": 0
       },
-      "label": "3030",
-      "slowest": 2312,
-      "fastest": 1067,
-      "average": 1690,
-      "commit": "98c52d6c5aad7a95fa25455e65b671a6e5735013",
+      "label": "3038",
+      "slowest": 2315,
+      "fastest": 1165,
+      "average": 1740,
+      "commit": "1c24e4dace7a76d43c99869a09a03955edc2776e",
       "branch": "main",
-      "ciJobUrl": "https://github.com/serenity-js/serenity-js-mocha-webdriverio-template/actions/runs/46626576480",
+      "ciJobUrl": "https://github.com/serenity-js/serenity-js-mocha-webdriverio-template/actions/runs/48480485937",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-mocha-webdriverio-template",
       "score": {
         "confidence": 100,
@@ -1424,7 +1424,7 @@ window.__SERENITY_REPORT_DATA__ = {
   "tags": [
     {
       "type": "browser",
-      "name": "chrome 158.0.8127.88",
+      "name": "chrome 160.0.8195.19",
       "scenarioCount": 2,
       "passed": 2,
       "failed": 0,
@@ -1459,7 +1459,7 @@ window.__SERENITY_REPORT_DATA__ = {
   "newFailures": [],
   "newPasses": [],
   "systemContext": {
-    "nodeVersion": "v24.23.0",
+    "nodeVersion": "v24.24.0",
     "os": {
       "name": "linux",
       "version": "7.0.0-1020-azure",
@@ -1473,17 +1473,17 @@ window.__SERENITY_REPORT_DATA__ = {
     "browsers": [
       {
         "name": "chrome",
-        "version": "158.0.8127.88"
+        "version": "160.0.8195.19"
       }
     ],
     "ci": {
       "provider": "GitHub Actions",
-      "buildNumber": "3030",
+      "buildNumber": "3038",
       "branch": "main",
-      "commit": "98c52d6c5aad7a95fa25455e65b671a6e5735013",
-      "commitMessage": "chore(deps): update dependency node to v24.23.0 (#1157)",
+      "commit": "1c24e4dace7a76d43c99869a09a03955edc2776e",
+      "commitMessage": "chore(deps): update dependency node to v24.24.0 (#1158)",
       "commitAuthor": "renovate[bot]",
-      "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-webdriverio-template/actions/runs/46626576480",
+      "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-webdriverio-template/actions/runs/48480485937",
       "workflow": "build",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-mocha-webdriverio-template",
       "triggeredBy": "renovate[bot]"
