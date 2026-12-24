@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-22T00:50:38.844Z",
+  "generated": "2026-12-24T15:39:31.382Z",
   "title": "serenity-js-mocha-webdriverio-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "4fa32b2745838e277b548e9b9d59d68bf3a6e56d",
+    "commit": "c182419bc69d84e117db02a454fede1c3d984fdc",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-webdriverio-template/actions/runs/50938699231"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-webdriverio-template/actions/runs/51616506488"
   },
   "latestRun": {
-    "timestamp": "2026-12-22T00:50:35.559Z",
-    "label": "3063",
+    "timestamp": "2026-12-24T15:39:27.621Z",
+    "label": "3067",
     "totals": {
       "passed": 2,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 3271
+    "duration": 3746
   },
   "runs": 1,
   "failureClusters": [],
@@ -40,12 +40,12 @@
     {
       "name": "offers examples to help you practice test automation",
       "source": "serenity-js_website.spec.ts",
-      "duration": 2212
+      "duration": 2486
     },
     {
       "name": "offers a web testing tutorial",
       "source": "serenity-js_website.spec.ts",
-      "duration": 1057
+      "duration": 1258
     }
   ]
 }
