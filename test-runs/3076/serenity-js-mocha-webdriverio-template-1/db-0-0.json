@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-31T18:35:50.188Z",
-  "finishedAt": "2026-12-31T18:35:53.312Z",
+  "startedAt": "2027-01-01T23:31:10.368Z",
+  "finishedAt": "2027-01-01T23:31:14.024Z",
   "outcomes": {
     "passed": 2,
     "failed": 0,
@@ -17,8 +17,8 @@
       "outcome": {
         "code": 64
       },
-      "duration": 992,
-      "startedAt": "2026-12-31T18:35:50.188Z",
+      "duration": 1297,
+      "startedAt": "2027-01-01T23:31:10.368Z",
       "source": {
         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts"
       },
@@ -47,8 +47,8 @@
           "outcome": {
             "code": 64
           },
-          "duration": 818,
-          "startedAt": "2026-12-31T18:35:50.204Z",
+          "duration": 1050,
+          "startedAt": "2027-01-01T23:31:10.402Z",
           "children": [],
           "location": {
             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
@@ -57,7 +57,7 @@
           },
           "artifacts": [
             {
-              "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-alice-navigates-to--https---serenity-3b7d2e5127.png",
+              "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-alice-navigates-to--https---serenity-3b7d2e5127.png",
               "type": "screenshot"
             }
           ]
@@ -68,8 +68,8 @@
           "outcome": {
             "code": 64
           },
-          "duration": 22,
-          "startedAt": "2026-12-31T18:35:51.073Z",
+          "duration": 33,
+          "startedAt": "2027-01-01T23:31:11.547Z",
           "children": [],
           "location": {
             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
@@ -78,7 +78,7 @@
           },
           "artifacts": [
             {
-              "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-alice-ensures-that-the-text-of-page--3b7d2e5127.png",
+              "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-alice-ensures-that-the-text-of-page--3b7d2e5127.png",
               "type": "screenshot"
             }
           ]
@@ -86,14 +86,14 @@
       ],
       "artifacts": [
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-alice-navigates-to--https---serenity-3b7d2e5127.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-alice-navigates-to--https---serenity-3b7d2e5127.png",
           "type": "screenshot",
-          "activityId": "bacw4puu17t0hum8qi8xf8ow"
+          "activityId": "ffvchao6tq3p7xpfaqj56mt2"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-alice-ensures-that-the-text-of-page--3b7d2e5127.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-alice-ensures-that-the-text-of-page--3b7d2e5127.png",
           "type": "screenshot",
-          "activityId": "rsnelkpeluw5pkv0d0zdmu88"
+          "activityId": "qgzakvqxkwxnk912vfhh0jhi"
         }
       ],
       "cast": [
@@ -134,8 +134,8 @@
       "outcome": {
         "code": 64
       },
-      "duration": 2130,
-      "startedAt": "2026-12-31T18:35:51.182Z",
+      "duration": 2355,
+      "startedAt": "2027-01-01T23:31:11.669Z",
       "source": {
         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts"
       },
@@ -164,8 +164,8 @@
           "outcome": {
             "code": 64
           },
-          "duration": 317,
-          "startedAt": "2026-12-31T18:35:51.187Z",
+          "duration": 173,
+          "startedAt": "2027-01-01T23:31:11.675Z",
           "children": [
             {
               "type": "Interaction",
@@ -173,8 +173,8 @@
               "outcome": {
                 "code": 64
               },
-              "duration": 170,
-              "startedAt": "2026-12-31T18:35:51.187Z",
+              "duration": 27,
+              "startedAt": "2027-01-01T23:31:11.676Z",
               "children": [],
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
@@ -186,16 +186,16 @@
                 "url": "https://www.githubstatus.com/api/v2/status.json",
                 "requestHeaders": "Accept: application/json, text/plain, */*\nUser-Agent: axios/1.22.0\nAccept-Encoding: gzip, compress, deflate, br",
                 "statusCode": 200,
-                "responseHeaders": "content-type: application/json; charset=utf-8\ncontent-length: 215\nconnection: close\ndate: Thu, 31 Dec 2026 18:35:51 GMT\nx-download-options: noopen\nx-permitted-cross-domain-policies: none\nreferrer-policy: strict-origin-when-cross-origin\nx-statuspage-version: d0b79fa4652d6ec85d296a596898c75ab1768d58\nstrict-transport-security: max-age=259200\nx-statuspage-skip-logging: true\naccess-control-allow-origin: *\ncache-control: max-age=10, public, s-maxage=10, stale-while-revalidate=20, stale-if-error=3600\nx-pollinator-metadata-service: status-page-web-pages\nx-runtime: 0.058180\nserver: AtlassianEdge\naccept-ranges: bytes\nx-content-type-options: nosniff\nx-xss-protection: 1; mode=block\natl-traceid: 2a5fa92a2e424c4bad39200faab3c4d2\natl-request-id: 2a5fa92a-2e42-4c4b-ad39-200faab3c4d2\nreport-to: {\"endpoints\": [{\"url\": \"https://dz8aopenkvv6s.cloudfront.net\"}], \"group\": \"endpoint-1\", \"include_subdomains\": true, \"max_age\": 600}\nnel: {\"failure_fraction\": 0.01, \"include_subdomains\": true, \"max_age\": 600, \"report_to\": \"endpoint-1\"}\nserver-timing: atl-edge;dur=58,atl-edge-internal;dur=3,atl-edge-upstream;dur=55,atl-edge-pop;desc=\"aws-us-east-1\"\netag: W/\"3daa89760d89501aca1738aa7d91b34c\"\nvary: Accept,Accept-Encoding\nx-cache: Miss from cloudfront\nvia: 1.1 345ac40e43857b24ab85c7affa4ec84c.cloudfront.net (CloudFront)\nx-amz-cf-pop: SEA900-P2\nalt-svc: h3=\":443\"; ma=86400\nx-amz-cf-id: ASjDlJBWMKKcmDMYCFTArvFMm-sQ_Ep9aviLcclw7Y-rHzITcN7kLQ==",
-                "responseBody": "{\n    \"page\": {\n        \"id\": \"kctbh9vrtdwd\",\n        \"name\": \"GitHub\",\n        \"url\": \"https://www.githubstatus.com\",\n        \"time_zone\": \"Etc/UTC\",\n        \"updated_at\": \"2026-12-31T15:14:16.090Z\"\n    },\n    \"status\": {\n        \"indicator\": \"none\",\n        \"description\": \"All Systems Operational\"\n    }\n}"
+                "responseHeaders": "content-type: application/json; charset=utf-8\ncontent-length: 215\nconnection: close\ndate: Fri, 01 Jan 2027 23:30:56 GMT\nx-download-options: noopen\nx-permitted-cross-domain-policies: none\nreferrer-policy: strict-origin-when-cross-origin\nx-statuspage-version: d0b79fa4652d6ec85d296a596898c75ab1768d58\nstrict-transport-security: max-age=259200\nx-statuspage-skip-logging: true\naccess-control-allow-origin: *\ncache-control: max-age=10, public, s-maxage=10, stale-while-revalidate=20, stale-if-error=3600\nx-pollinator-metadata-service: status-page-web-pages\nx-runtime: 0.148365\nserver: AtlassianEdge\naccept-ranges: bytes\nx-content-type-options: nosniff\nx-xss-protection: 1; mode=block\natl-traceid: bff0bf5d31454996a28f91af6b0b37ca\natl-request-id: bff0bf5d-3145-4996-a28f-91af6b0b37ca\nreport-to: {\"endpoints\": [{\"url\": \"https://dz8aopenkvv6s.cloudfront.net\"}], \"group\": \"endpoint-1\", \"include_subdomains\": true, \"max_age\": 600}\nnel: {\"failure_fraction\": 0.01, \"include_subdomains\": true, \"max_age\": 600, \"report_to\": \"endpoint-1\"}\netag: W/\"75ddbb6a77e11fcdf7b1a29b0ce937d0\"\nvary: Accept,Accept-Encoding\nx-cache: Hit from cloudfront\nvia: 1.1 336702a3fb556c2c02b604e07553dd94.cloudfront.net (CloudFront)\nx-amz-cf-pop: IAD12-P5\nalt-svc: h3=\":443\"; ma=86400\nx-amz-cf-id: pai9_60cTbOuaCHF7qZcIC5jXW4QQQ33fyTBoC9x129m7o2Dvpw2Ig==\nage: 15",
+                "responseBody": "{\n    \"page\": {\n        \"id\": \"kctbh9vrtdwd\",\n        \"name\": \"GitHub\",\n        \"url\": \"https://www.githubstatus.com\",\n        \"time_zone\": \"Etc/UTC\",\n        \"updated_at\": \"2027-01-01T22:54:18.154Z\"\n    },\n    \"status\": {\n        \"indicator\": \"none\",\n        \"description\": \"All Systems Operational\"\n    }\n}"
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/artifact-get-https---www-githubstatus-com-api-v2-status-json-6df37ac76c.json",
+                  "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/artifact-get-https---www-githubstatus-com-api-v2-status-json-f907cc96cb.json",
                   "type": "screenshot"
                 },
                 {
-                  "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-sends-a-get-request-to--http-3b7d2e5127.png",
+                  "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-sends-a-get-request-to--http-3b7d2e5127.png",
                   "type": "screenshot"
                 }
               ]
@@ -207,7 +207,7 @@
                 "code": 64
               },
               "duration": 0,
-              "startedAt": "2026-12-31T18:35:51.409Z",
+              "startedAt": "2027-01-01T23:31:11.755Z",
               "children": [],
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
@@ -216,7 +216,7 @@
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-ensures-that-the-status-of-t-3b7d2e5127.png",
+                  "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-ensures-that-the-status-of-t-3b7d2e5127.png",
                   "type": "screenshot"
                 }
               ]
@@ -228,7 +228,7 @@
                 "code": 64
               },
               "duration": 1,
-              "startedAt": "2026-12-31T18:35:51.452Z",
+              "startedAt": "2027-01-01T23:31:11.817Z",
               "children": [],
               "location": {
                 "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
@@ -237,7 +237,7 @@
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-ensures-that-github-status-d-3b7d2e5127.png",
+                  "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-ensures-that-github-status-d-3b7d2e5127.png",
                   "type": "screenshot"
                 }
               ]
@@ -255,8 +255,8 @@
           "outcome": {
             "code": 64
           },
-          "duration": 1297,
-          "startedAt": "2026-12-31T18:35:51.526Z",
+          "duration": 1555,
+          "startedAt": "2027-01-01T23:31:11.883Z",
           "children": [
             {
               "type": "Task",
@@ -264,8 +264,8 @@
               "outcome": {
                 "code": 64
               },
-              "duration": 622,
-              "startedAt": "2026-12-31T18:35:51.526Z",
+              "duration": 776,
+              "startedAt": "2027-01-01T23:31:11.883Z",
               "children": [
                 {
                   "type": "Interaction",
@@ -273,8 +273,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 354,
-                  "startedAt": "2026-12-31T18:35:51.526Z",
+                  "duration": 502,
+                  "startedAt": "2027-01-01T23:31:11.883Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -283,7 +283,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-navigates-to--https---todo-app-04a270aa93.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-navigates-to--https---todo-app-7b0b3e7c34.png",
                       "type": "screenshot"
                     }
                   ]
@@ -295,7 +295,7 @@
                     "code": 64
                   },
                   "duration": 12,
-                  "startedAt": "2026-12-31T18:35:51.931Z",
+                  "startedAt": "2027-01-01T23:31:12.479Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
@@ -304,7 +304,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-ensures-that-website-title-doe-7b0b3e7c34.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-ensures-that-website-title-doe-7b0b3e7c34.png",
                       "type": "screenshot"
                     }
                   ]
@@ -315,8 +315,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 49,
-                  "startedAt": "2026-12-31T18:35:52.035Z",
+                  "duration": 51,
+                  "startedAt": "2027-01-01T23:31:12.553Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -325,7 +325,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until--what-needs-to-be--7b0b3e7c34.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until--what-needs-to-be--7b0b3e7c34.png",
                       "type": "screenshot"
                     }
                   ]
@@ -337,7 +337,7 @@
                     "code": 64
                   },
                   "duration": 14,
-                  "startedAt": "2026-12-31T18:35:52.134Z",
+                  "startedAt": "2027-01-01T23:31:12.645Z",
                   "children": [
                     {
                       "type": "Task",
@@ -346,7 +346,7 @@
                         "code": 64
                       },
                       "duration": 14,
-                      "startedAt": "2026-12-31T18:35:52.134Z",
+                      "startedAt": "2027-01-01T23:31:12.645Z",
                       "children": [],
                       "location": {
                         "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -374,8 +374,8 @@
               "outcome": {
                 "code": 64
               },
-              "duration": 238,
-              "startedAt": "2026-12-31T18:35:52.148Z",
+              "duration": 258,
+              "startedAt": "2027-01-01T23:31:12.659Z",
               "children": [
                 {
                   "type": "Interaction",
@@ -383,8 +383,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 36,
-                  "startedAt": "2026-12-31T18:35:52.148Z",
+                  "duration": 35,
+                  "startedAt": "2027-01-01T23:31:12.660Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -393,7 +393,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--buy-dog-food--into--wh-f81528b487.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--buy-dog-food--into--wh-f81528b487.png",
                       "type": "screenshot"
                     }
                   ]
@@ -404,8 +404,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 62,
-                  "startedAt": "2026-12-31T18:35:52.226Z",
+                  "duration": 64,
+                  "startedAt": "2027-01-01T23:31:12.745Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -414,7 +414,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-352c3cf374.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-352c3cf374.png",
                       "type": "screenshot"
                     }
                   ]
@@ -425,8 +425,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 25,
-                  "startedAt": "2026-12-31T18:35:52.319Z",
+                  "duration": 26,
+                  "startedAt": "2027-01-01T23:31:12.849Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -435,7 +435,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-352c3cf374.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-352c3cf374.png",
                       "type": "screenshot"
                     }
                   ]
@@ -453,8 +453,8 @@
               "outcome": {
                 "code": 64
               },
-              "duration": 213,
-              "startedAt": "2026-12-31T18:35:52.386Z",
+              "duration": 229,
+              "startedAt": "2027-01-01T23:31:12.917Z",
               "children": [
                 {
                   "type": "Interaction",
@@ -462,8 +462,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 24,
-                  "startedAt": "2026-12-31T18:35:52.386Z",
+                  "duration": 31,
+                  "startedAt": "2027-01-01T23:31:12.917Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -472,7 +472,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--feed-the-dog--into--wh-1e634d11d8.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--feed-the-dog--into--wh-1e634d11d8.png",
                       "type": "screenshot"
                     }
                   ]
@@ -483,8 +483,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 39,
-                  "startedAt": "2026-12-31T18:35:52.450Z",
+                  "duration": 44,
+                  "startedAt": "2027-01-01T23:31:12.999Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -493,7 +493,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-5bcda1ff33.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-5bcda1ff33.png",
                       "type": "screenshot"
                     }
                   ]
@@ -504,8 +504,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 27,
-                  "startedAt": "2026-12-31T18:35:52.541Z",
+                  "duration": 32,
+                  "startedAt": "2027-01-01T23:31:13.084Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -514,7 +514,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-5bcda1ff33.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-5bcda1ff33.png",
                       "type": "screenshot"
                     }
                   ]
@@ -532,8 +532,8 @@
               "outcome": {
                 "code": 64
               },
-              "duration": 224,
-              "startedAt": "2026-12-31T18:35:52.599Z",
+              "duration": 291,
+              "startedAt": "2027-01-01T23:31:13.147Z",
               "children": [
                 {
                   "type": "Interaction",
@@ -541,8 +541,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 30,
-                  "startedAt": "2026-12-31T18:35:52.599Z",
+                  "duration": 39,
+                  "startedAt": "2027-01-01T23:31:13.147Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -551,7 +551,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--book-a-vet-s-appointme-03f7e70cee.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--book-a-vet-s-appointme-03f7e70cee.png",
                       "type": "screenshot"
                     }
                   ]
@@ -562,8 +562,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 38,
-                  "startedAt": "2026-12-31T18:35:52.670Z",
+                  "duration": 43,
+                  "startedAt": "2027-01-01T23:31:13.237Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -572,7 +572,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-0a88cf2627.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-0a88cf2627.png",
                       "type": "screenshot"
                     }
                   ]
@@ -583,8 +583,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 42,
-                  "startedAt": "2026-12-31T18:35:52.750Z",
+                  "duration": 44,
+                  "startedAt": "2027-01-01T23:31:13.332Z",
                   "children": [],
                   "location": {
                     "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
@@ -593,7 +593,7 @@
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-0a88cf2627.png",
+                      "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-0a88cf2627.png",
                       "type": "screenshot"
                     }
                   ]
@@ -618,8 +618,8 @@
           "outcome": {
             "code": 64
           },
-          "duration": 400,
-          "startedAt": "2026-12-31T18:35:52.823Z",
+          "duration": 481,
+          "startedAt": "2027-01-01T23:31:13.438Z",
           "children": [
             {
               "type": "Task",
@@ -627,8 +627,8 @@
               "outcome": {
                 "code": 64
               },
-              "duration": 217,
-              "startedAt": "2026-12-31T18:35:52.823Z",
+              "duration": 249,
+              "startedAt": "2027-01-01T23:31:13.438Z",
               "children": [
                 {
                   "type": "Task",
@@ -636,8 +636,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 217,
-                  "startedAt": "2026-12-31T18:35:52.823Z",
+                  "duration": 248,
+                  "startedAt": "2027-01-01T23:31:13.439Z",
                   "children": [
                     {
                       "type": "Task",
@@ -645,8 +645,8 @@
                       "outcome": {
                         "code": 64
                       },
-                      "duration": 184,
-                      "startedAt": "2026-12-31T18:35:52.856Z",
+                      "duration": 210,
+                      "startedAt": "2027-01-01T23:31:13.477Z",
                       "children": [
                         {
                           "type": "Interaction",
@@ -654,8 +654,8 @@
                           "outcome": {
                             "code": 64
                           },
-                          "duration": 142,
-                          "startedAt": "2026-12-31T18:35:52.857Z",
+                          "duration": 158,
+                          "startedAt": "2027-01-01T23:31:13.477Z",
                           "children": [],
                           "location": {
                             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
@@ -664,7 +664,7 @@
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-clicks-on-toggle-button-of-an--9aecc71117.png",
+                              "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-clicks-on-toggle-button-of-an--9aecc71117.png",
                               "type": "screenshot"
                             }
                           ]
@@ -696,8 +696,8 @@
               "outcome": {
                 "code": 64
               },
-              "duration": 183,
-              "startedAt": "2026-12-31T18:35:53.040Z",
+              "duration": 232,
+              "startedAt": "2027-01-01T23:31:13.687Z",
               "children": [
                 {
                   "type": "Task",
@@ -705,8 +705,8 @@
                   "outcome": {
                     "code": 64
                   },
-                  "duration": 183,
-                  "startedAt": "2026-12-31T18:35:53.040Z",
+                  "duration": 231,
+                  "startedAt": "2027-01-01T23:31:13.688Z",
                   "children": [
                     {
                       "type": "Task",
@@ -714,8 +714,8 @@
                       "outcome": {
                         "code": 64
                       },
-                      "duration": 151,
-                      "startedAt": "2026-12-31T18:35:53.072Z",
+                      "duration": 193,
+                      "startedAt": "2027-01-01T23:31:13.726Z",
                       "children": [
                         {
                           "type": "Interaction",
@@ -723,8 +723,8 @@
                           "outcome": {
                             "code": 64
                           },
-                          "duration": 101,
-                          "startedAt": "2026-12-31T18:35:53.072Z",
+                          "duration": 132,
+                          "startedAt": "2027-01-01T23:31:13.726Z",
                           "children": [],
                           "location": {
                             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
@@ -733,7 +733,7 @@
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-clicks-on-toggle-button-of-an--5f4b0ac12f.png",
+                              "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-clicks-on-toggle-button-of-an--5f4b0ac12f.png",
                               "type": "screenshot"
                             }
                           ]
@@ -772,8 +772,8 @@
           "outcome": {
             "code": 64
           },
-          "duration": 16,
-          "startedAt": "2026-12-31T18:35:53.224Z",
+          "duration": 23,
+          "startedAt": "2027-01-01T23:31:13.919Z",
           "children": [],
           "location": {
             "path": "/__w/serenity-js-mocha-webdriverio-template/serenity-js-mocha-webdriverio-template/test/specs/serenity-js_website.spec.ts",
@@ -782,7 +782,7 @@
           },
           "artifacts": [
             {
-              "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-ensures-that-number-of-items-l-5f4b0ac12f.png",
+              "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-ensures-that-number-of-items-l-5f4b0ac12f.png",
               "type": "screenshot"
             }
           ]
@@ -790,99 +790,99 @@
       ],
       "artifacts": [
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/artifact-get-https---www-githubstatus-com-api-v2-status-json-6df37ac76c.json",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/artifact-get-https---www-githubstatus-com-api-v2-status-json-f907cc96cb.json",
           "type": "screenshot",
-          "activityId": "kxhyg6p3vzfi8ciawcg867ti"
+          "activityId": "nj3n3ue35bpw3mivm2uv1mgq"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-sends-a-get-request-to--http-3b7d2e5127.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-sends-a-get-request-to--http-3b7d2e5127.png",
           "type": "screenshot",
-          "activityId": "kxhyg6p3vzfi8ciawcg867ti"
+          "activityId": "nj3n3ue35bpw3mivm2uv1mgq"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-ensures-that-the-status-of-t-3b7d2e5127.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-ensures-that-the-status-of-t-3b7d2e5127.png",
           "type": "screenshot",
-          "activityId": "par6gtf08f3wu5deh4h074pw"
+          "activityId": "sf2bscg7kzp4j2i0ec5zp6p7"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-ensures-that-github-status-d-3b7d2e5127.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-apisitt-ensures-that-github-status-d-3b7d2e5127.png",
           "type": "screenshot",
-          "activityId": "p8mmk7t5trclau53eyzfr5ft"
+          "activityId": "htspexjk6swddlhe8mjzpqsl"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-navigates-to--https---todo-app-04a270aa93.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-navigates-to--https---todo-app-7b0b3e7c34.png",
           "type": "screenshot",
-          "activityId": "zk3z2zfylzmpmsalk7hty95w"
+          "activityId": "haz4y6ppb9gpz8f0hza5qgl4"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-ensures-that-website-title-doe-7b0b3e7c34.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-ensures-that-website-title-doe-7b0b3e7c34.png",
           "type": "screenshot",
-          "activityId": "f3sm6i7fw4pr7m5y44qgi38q"
+          "activityId": "h2ac9rnde572twex87hkfaah"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until--what-needs-to-be--7b0b3e7c34.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until--what-needs-to-be--7b0b3e7c34.png",
           "type": "screenshot",
-          "activityId": "hpzx9m0gl43mxg0eeu8yfunq"
+          "activityId": "zfzui8j3kldtvexh91xu0avp"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--buy-dog-food--into--wh-f81528b487.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--buy-dog-food--into--wh-f81528b487.png",
           "type": "screenshot",
-          "activityId": "rs4xn5ii9a9cq8zkgwsfao2h"
+          "activityId": "q9fqfui9d3wqj7x3x6ni5dtg"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-352c3cf374.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-352c3cf374.png",
           "type": "screenshot",
-          "activityId": "w4ww0irhwnmhvb5xe9d4vuyt"
+          "activityId": "joz4dy9aqdnk6l7spjjjd9eh"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-352c3cf374.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-352c3cf374.png",
           "type": "screenshot",
-          "activityId": "i37tkwfiw35hy96hh143mk2z"
+          "activityId": "y2hnhalqircmuzp6skuwkqi7"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--feed-the-dog--into--wh-1e634d11d8.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--feed-the-dog--into--wh-1e634d11d8.png",
           "type": "screenshot",
-          "activityId": "bnq94rdtkr3dzgjqa0wmfmdi"
+          "activityId": "ms1dq80i1t2rw1vswzbewjeg"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-5bcda1ff33.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-5bcda1ff33.png",
           "type": "screenshot",
-          "activityId": "k3tay94vj4ncrpl8bruazs3p"
+          "activityId": "zuzlym3kuk120bmowa9hydib"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-5bcda1ff33.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-5bcda1ff33.png",
           "type": "screenshot",
-          "activityId": "v591kiidb32wkf73zzbxhcz2"
+          "activityId": "obxnbuvyu7qmtggcvjx7dr1b"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--book-a-vet-s-appointme-03f7e70cee.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-enters--book-a-vet-s-appointme-03f7e70cee.png",
           "type": "screenshot",
-          "activityId": "or31ascxj6vqntxkvfo2pi1w"
+          "activityId": "nyucubt06d3j1s9fc1c3oxfw"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-0a88cf2627.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-presses-key-enter-in--what-nee-0a88cf2627.png",
           "type": "screenshot",
-          "activityId": "elya4mbn3h0w185ux96igl3n"
+          "activityId": "srgsrqgv0eptmq2x1ij3w1vf"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-0a88cf2627.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-waits-until-the-text-of-displa-0a88cf2627.png",
           "type": "screenshot",
-          "activityId": "g6xo4ar58glu9nsru1bc97xz"
+          "activityId": "i77gtjfb6g6qrksfo8eyt3qi"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-clicks-on-toggle-button-of-an--9aecc71117.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-clicks-on-toggle-button-of-an--9aecc71117.png",
           "type": "screenshot",
-          "activityId": "mdph81b39sx3qbnqi0sem8om"
+          "activityId": "vac64xa4axwlvl693y3nktfw"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-clicks-on-toggle-button-of-an--5f4b0ac12f.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-clicks-on-toggle-button-of-an--5f4b0ac12f.png",
           "type": "screenshot",
-          "activityId": "vxc0dlgg9qna8k5swh6doy4y"
+          "activityId": "lxfa00pz6h7d9i62dwpqrkzg"
         },
         {
-          "path": "test-runs/3073/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-ensures-that-number-of-items-l-5f4b0ac12f.png",
+          "path": "test-runs/3076/serenity-js-mocha-webdriverio-template-1/screenshot-linux-chrome-159-0-8154-112-wendy-ensures-that-number-of-items-l-5f4b0ac12f.png",
           "type": "screenshot",
-          "activityId": "w4nwwbhobho4oop1xymaqn57"
+          "activityId": "hbnwifzklnyagn50eqn59hbz"
         }
       ],
       "cast": [
@@ -973,26 +973,26 @@
     "nodeVersion": "v24.24.0",
     "os": {
       "name": "linux",
-      "version": "7.0.0-1021-aws",
+      "version": "7.0.0-1024-azure",
       "arch": "x64"
     },
     "serenityVersion": "3.50.1",
     "runtime": {
       "provider": "GitHub Actions",
-      "buildNumber": "3073",
+      "buildNumber": "3076",
       "branch": "main",
-      "commit": "38370402d436b81df90386b0a9ca1f756341cf11",
-      "commitMessage": "chore(deps): declare tiny-types ^2.2.0 (#1164)",
-      "commitAuthor": "Serenity/JS Agent",
-      "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-webdriverio-template/actions/runs/53017892827",
+      "commit": "dc56cba1b951ad03f9844a8cc22870014c2c6433",
+      "commitMessage": "chore(deps): update dependency tiny-types to ^2.2.1 (#1165)",
+      "commitAuthor": "renovate[bot]",
+      "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-webdriverio-template/actions/runs/53216497447",
       "workflow": "build",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-mocha-webdriverio-template",
-      "triggeredBy": "jan-molak"
+      "triggeredBy": "renovate[bot]"
     },
     "projectName": "serenity-js-mocha-webdriverio-template",
     "packageManager": "npm"
   },
-  "testRunId": "3073",
+  "testRunId": "3076",
   "moduleId": "serenity-js-mocha-webdriverio-template",
   "attempt": 1
 }
